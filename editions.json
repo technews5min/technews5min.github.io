@@ -1,6 +1,23 @@
 {
   "editions": [
     {
+      "date": "2026-11-21",
+      "type": "weekly",
+      "path": "resumo-2026-11-21.html",
+      "title": "Resumo semanal 005 · 15 a 21/11",
+      "updatedAt": "2026-11-21T08:03:00-03:00",
+      "sourceUrls": [
+        "https://www.php.net/releases/8_6_0.php",
+        "https://www.php.net/supported-versions.php",
+        "https://openai.com/index/managing-frontier-ai-risk/",
+        "https://techcommunity.microsoft.com/blog/azurearcblog/whats-new-with-sovereign-private-cloud-at-microsoft-ignite-2026/4573886",
+        "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
+        "https://gpuopen.com/learn/amd-fsr-upscaling-412-xbox/",
+        "https://www.ea.com/news/building-eas-next-chapter",
+        "https://blog.bioware.com/2026/10/21/bioware-update/"
+      ]
+    },
+    {
       "date": "2026-11-14",
       "type": "weekly",
       "path": "resumo-2026-11-14.html",
