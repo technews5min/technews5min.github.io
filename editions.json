@@ -1,6 +1,22 @@
 {
   "editions": [
     {
+      "date": "2026-11-28",
+      "type": "weekly",
+      "path": "resumo-2026-11-28.html",
+      "title": "Resumo semanal 006 · 22 a 28/11",
+      "updatedAt": "2026-11-28T08:05:00-03:00",
+      "sourceUrls": [
+        "https://www.php.net/releases/8_6_0.php",
+        "https://www.php.net/supported-versions.php",
+        "https://openai.com/index/managing-frontier-ai-risk/",
+        "https://techcommunity.microsoft.com/blog/azurearcblog/whats-new-with-sovereign-private-cloud-at-microsoft-ignite-2026/4573886",
+        "https://gpuopen.com/learn/amd-fsr-upscaling-412-xbox/",
+        "https://www.ea.com/news/bioware-update",
+        "https://www.ea.com/news/building-eas-next-chapter"
+      ]
+    },
+    {
       "date": "2026-11-21",
       "type": "weekly",
       "path": "resumo-2026-11-21.html",
