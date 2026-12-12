@@ -1,6 +1,21 @@
 {
   "editions": [
     {
+      "date": "2026-12-12",
+      "type": "weekly",
+      "path": "resumo-2026-12-12.html",
+      "title": "Resumo semanal 008 · 06 a 12/12",
+      "updatedAt": "2026-12-12T07:57:41-03:00",
+      "sourceUrls": [
+        "https://openai.com/index/vulnerability-response-with-ai/",
+        "https://www.microsoft.com/en-us/msrc/blog/2026/12/protecting-our-customers-as-we-respond-to-a-new-scale-of-vulnerability-discovery",
+        "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+        "https://www.reuters.com/legal/litigation/us-labor-department-suspends-kroger-green-card-applications-investigates-foreign-2026-12-11/",
+        "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+        "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/"
+      ]
+    },
+    {
       "date": "2026-12-05",
       "type": "weekly",
       "path": "resumo-2026-12-05.html",
