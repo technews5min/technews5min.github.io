@@ -1,6 +1,20 @@
 {
   "editions": [
     {
+      "date": "2026-12-19",
+      "type": "weekly",
+      "path": "resumo-2026-12-19.html",
+      "title": "Resumo semanal 009 · 13 a 19/12",
+      "updatedAt": "2026-12-19T08:06:33-03:00",
+      "sourceUrls": [
+        "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+        "https://www.anthropic.com/conjectures",
+        "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+        "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai",
+        "https://opensource.googleblog.com/2026/12/google-summer-of-code-2005-2026-two-decades-of-open-source-impact.html"
+      ]
+    },
+    {
       "date": "2026-12-12",
       "type": "weekly",
       "path": "resumo-2026-12-12.html",
