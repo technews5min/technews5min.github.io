@@ -1,6 +1,20 @@
 {
   "editions": [
     {
+      "date": "2026-12-26",
+      "type": "weekly",
+      "path": "resumo-2026-12-26.html",
+      "title": "Resumo semanal 010 · 20 a 26/12",
+      "updatedAt": "2026-12-26T08:04:35-03:00",
+      "sourceUrls": [
+        "https://openai.com/index/voyager/",
+        "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnotes-security",
+        "https://qz.com/tech-giants-hire-energy-traders-ai-data-centers-122126",
+        "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
+        "https://www.teamcherry.com.au/blog/holiday2026"
+      ]
+    },
+    {
       "date": "2026-12-19",
       "type": "weekly",
       "path": "resumo-2026-12-19.html",
