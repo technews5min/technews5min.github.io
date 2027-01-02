@@ -1,6 +1,23 @@
 {
   "editions": [
     {
+      "date": "2027-01-02",
+      "type": "weekly",
+      "path": "resumo-2027-01-02.html",
+      "title": "Resumo semanal 011 · 27/12 a 02/01",
+      "updatedAt": "2027-01-02T08:00:43-03:00",
+      "sourceUrls": [
+        "https://blog.google/intl/pt-br/unauthorized-exfiltration-testing-environment/",
+        "https://support.claude.com/pt/articles/19350237-titulos-de-chat-e-dados-de-localizacao-compartilhados-erroneamente-com-nosso-provedor-de-prevencao-de-fraudes",
+        "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/",
+        "https://www.livemint.com/companies/news/ibms-relocate-or-resign-ultimatum-microsofts-veo-how-two-employee-severance-packages-compare-amid-dec-31-deadline-11798720818869.html",
+        "https://blogs.microsoft.com/blog/2026/10/26/introducing-a-voluntary-exit-offer/",
+        "https://asrock.com/news/index.anz.asp?iD=5881",
+        "https://www.ces.tech/plan-your-visit/dates-and-hours/",
+        "https://blog.br.playstation.com/2026/12/30/jogos-mensais-playstation-plus-para-janeiro-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2/"
+      ]
+    },
+    {
       "date": "2026-12-26",
       "type": "weekly",
       "path": "resumo-2026-12-26.html",
